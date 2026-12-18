@@ -18,8 +18,10 @@
     },
     {
       "nom": "la-deco-event.net",
-      "ok": true,
-      "problemes": []
+      "ok": false,
+      "problemes": [
+        "Nom de domaine : domaine valable encore 29 jours — à renouveler chez le registrar."
+      ]
     }
   ]
 }
